@@ -585,6 +585,8 @@ body[class] footer{background:#fffaf2;color:#5c4964}
 .front-essential .front-heading{background:linear-gradient(105deg,#d6b8ff,#ffd2e1 68%,#ffe3a4)}
 .front-essential .front-story{border-color:#dec9f2}
 .front-essential .front-story small{color:#5e436e}
+.front-context{font-size:.875rem;line-height:1.45;margin:.45rem 0;color:#332440;overflow-wrap:anywhere}
+.front-details{font-weight:650}
 .front-essential .front-new{color:#783b71}
 @media(max-width:680px){
  body[class] #tabs{justify-content:flex-start}
@@ -767,25 +769,58 @@ function storyThumbnail(story){
  const image=storyPhoto(story);
  return image?`<img class="front-thumb" src="${escapeHTML(image)}" alt="" width="76" height="53" loading="lazy" referrerpolicy="no-referrer">`:"";
 }
-function renderFrontStory(story){
+function frontSummary(story){
+ const excerpt=(story.translationEs||story.summary||"").trim();
+ const summary=excerpt.split(/\s+(?:Además|Análisis|Vídeo|Series de la semana)\s+-\s+|\s+Continue reading\.{3}/i)[0].trim();
+ const cleanTitle=editorialTitle(story);
+ const cleanSummary=editorialTitle({...story,title:summary});
+ const sourceNames=[story.category,...(story.sources||[]).map(source=>source.name)]
+  .filter(Boolean).map(title=>editorialTitle({title}));
+ const extra=cleanSummary.startsWith(cleanTitle+" ") ? cleanSummary.slice(cleanTitle.length+1) : cleanSummary;
+ if(!extra||extra===cleanTitle||sourceNames.includes(extra)||extra.split(" ").length<6)return "";
+ if(!cleanSummary.startsWith(cleanTitle+" "))return summary;
+ const title=story.title.replace(/ - [^-]+$/,suffix=>(story.sources||[]).some(source=>
+  source.name?.toLocaleLowerCase("es")===suffix.slice(3).trim().toLocaleLowerCase("es"))?"":suffix).trim();
+ return summary.toLocaleLowerCase("es").startsWith(title.toLocaleLowerCase("es"))
+  ?summary.slice(title.length).replace(/^[\s.,:;|–—-]+/,"")
+  :summary;
+}
+function frontDetails(story){
+ const date=/^\d{4}-\d{2}-\d{2}$/.test(story.eventDate||"")?new Date(story.eventDate+"T12:00:00Z"):null;
+ const day=date&&!Number.isNaN(date.valueOf())?date.toLocaleDateString("es-ES",{day:"numeric",month:"long",timeZone:"UTC"}):"";
+ return [day,story.eventTime,story.eventVenue,story.eventPrice].filter(Boolean).join(" · ");
+}
+function hasFrontHeadline(story){
+ const title=editorialTitle(story);
+ return title&&![story.category,...(story.sources||[]).map(source=>source.name)]
+  .filter(Boolean).some(name=>editorialTitle({title:name})===title);
+}
+function renderFrontStory(story, showDetails=false){
  const sources=(story.sources||[]).filter(item=>validUrl(item.url));
  const source=sources[0];
  const title=escapeHTML(story.title);
+ const context=showDetails?frontSummary(story):"";
+ const details=showDetails?frontDetails(story):"";
  const alternatives=sources.slice(1).map(item=>`<a href="${escapeHTML(validUrl(item.url))}" target="_blank" rel="noopener noreferrer">${escapeHTML(item.name)}</a>`).join(" · ");
  return `<li class="front-story"><div>
   <h3>${source?`<a href="${escapeHTML(validUrl(source.url))}" target="_blank" rel="noopener noreferrer">${title}</a>`:title}</h3>
+  ${context?`<p class="front-context">${escapeHTML(context)}</p>`:""}${details?`<p class="front-context front-details">${escapeHTML(details)}</p>`:""}
   <small>${escapeHTML(source?.name||"")}${alternatives?` · ${alternatives}`:""}${newStoryIds.has(storyId(story))?'<span class="front-new">Nuevo</span>':""}</small>
  </div>${storyThumbnail(story)}</li>`;
 }
 
 function renderFront(){
  const today=new Intl.DateTimeFormat("sv-SE",{timeZone:"Europe/Madrid"}).format(new Date());
- const shortlists=sections.map(section=>{
-  const candidates=stories.filter(story=>story.section===section.id);
+ const ranked=sections.map(section=>{
+  const candidates=stories.filter(story=>story.section===section.id&&hasFrontHeadline(story));
   candidates.sort((a,b)=>geographicOrder(a,b)||sectionPriority(b,today)-sectionPriority(a,today));
-  return uniqueHeadlines(candidates);
+  return candidates;
  });
- const candidates=sections.map((section,index)=>shortlists[index][0])
+ const shortlists=ranked.map(items=>uniqueHeadlines(items));
+ const candidates=ranked.map(items=>{
+  const usable=items.filter(story=>frontSummary(story)||frontDetails(story));
+  return usable.find(story=>story.language==="es"||story.translationEs)||usable[0];
+ })
   .filter(story=>story&&["espana","mundo","cultura","television","tecnologia"].includes(story.section))
   .sort((a,b)=>{
    const importance=story=>Math.min(2,(story.sources?.length||1)-1)*3+
@@ -795,7 +830,7 @@ function renderFront(){
  const essential=live?uniqueHeadlines(candidates):[];
  const lead=essential.length?`<section class="front-section front-essential" aria-labelledby="front-essential">
   <div class="front-heading"><h2 id="front-essential">Imprescindibles</h2></div>
-  <ul class="front-list">${essential.map(renderFrontStory).join("")}</ul>
+  <ul class="front-list">${essential.map(story=>renderFrontStory(story,true)).join("")}</ul>
  </section>`:"";
  $("front").innerHTML=lead+sections.map((section,index)=>{
   const headlines=shortlists[index];
@@ -804,7 +839,7 @@ function renderFront(){
     <h2 id="front-${section.id}">${section.name}</h2>
     <button type="button" data-tab="${section.id}" aria-label="Ver sección completa: ${section.name}">Ver sección completa →</button>
    </div>
-   ${headlines.length?`<ul class="front-list">${headlines.map(renderFrontStory).join("")}</ul>`:'<p class="front-empty">Sin titulares en esta edición.</p>'}
+   ${headlines.length?`<ul class="front-list">${headlines.map(story=>renderFrontStory(story)).join("")}</ul>`:'<p class="front-empty">Sin titulares en esta edición.</p>'}
   </section>`;
  }).join("");
 }
