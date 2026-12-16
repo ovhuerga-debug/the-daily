@@ -627,6 +627,33 @@ body.viral .section{font-size:clamp(32px,5vw,48px);line-height:1.08;text-transfo
 body.viral #articles article h2,body.viral #articles article:first-child h2{
  font-size:clamp(19px,2.4vw,28px);line-height:1.22;font-weight:750;letter-spacing:-.025em
 }
+/* Men's Style editorial */
+#mens-style{margin:0 0 25px;padding:20px;background:#fffdf9;border:1px solid #e4d7bf;border-radius:16px;color:#24221e}
+#mens-style[hidden]{display:none}
+#mens-style .style-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid #dfd4bd;padding-bottom:12px;margin-bottom:16px}
+#mens-style h2{font-family:Georgia,serif;font-size:clamp(29px,5vw,46px);letter-spacing:-.045em;line-height:1;margin:0}
+#mens-style .style-date{font-size:13px;font-weight:650;color:#715d3a}
+#mens-style .style-note{font-size:14px;color:#655b4c;margin:0 0 14px}
+#mens-style .style-looks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+#mens-style .style-look{overflow:hidden;border:1px solid #e1d8c6;border-radius:12px;min-width:0;background:#fff;padding:0}
+#mens-style .style-photo{display:block;width:100%;aspect-ratio:3/4;object-fit:contain;background:#eae5da}
+#mens-style .style-look-content{padding:14px}
+#mens-style .style-look h3{font-family:Georgia,serif;font-size:25px;line-height:1.05;margin:6px 0 12px}
+#mens-style .style-occasion{font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:#79510f;font-size:12px}
+#mens-style .style-look ul{padding-left:18px;margin:12px 0;font-size:15px;line-height:1.5}
+#mens-style .style-look p{font-size:14px;line-height:1.5;margin:10px 0;color:#29251f}
+#mens-style a{color:#684506;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+#mens-style .style-credit{font-size:12px;color:#6b6254}
+#mens-style .style-spotlight{margin:18px 0;padding:16px;background:#f3ebdb;border-radius:12px}
+#mens-style .style-spotlight h3{margin:0 0 6px;font-size:22px}
+#mens-style .style-spotlight p{margin:8px 0;font-size:15px}
+#mens-style .style-brands{margin-top:16px;border-top:1px solid #dfd4bd;padding-top:14px}
+#mens-style .style-brands summary{font-weight:800;cursor:pointer;font-size:18px}
+#mens-style .style-brand-group{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 16px}
+#mens-style .style-brand-group span{border:1px solid #e2d6c1;padding:6px 10px;border-radius:20px;font-size:14px;background:#faf5eb}
+#mens-style .style-sources{font-size:13px;line-height:1.6;margin-top:12px}
+@media(max-width:720px){#mens-style{padding:14px}#mens-style .style-looks{grid-template-columns:1fr}#mens-style .style-photo{max-height:520px}}
+
 </style>
 </head>
 <body class="portada">
@@ -658,6 +685,7 @@ cuando conectemos las fuentes y el sistema de publicación.
 <div id="front" class="front-grid" hidden></div>
 <div id="personal" class="front-grid personal-grid" hidden></div>
 <div id="tv-radar" hidden></div>
+<section id="mens-style" aria-labelledby="mens-style-title" hidden></section>
 <div id="articles"></div>
 </main>
 <footer>THE DAILY · Información con contexto y fuentes</footer>
@@ -1004,6 +1032,31 @@ function renderCityAgenda(){
   </details>
  </section>`;
 }
+let mensStyle=null;
+let mensStyleError=false;
+const mensBrandGroups=[["Marcas de culto","AMI Paris|Our Legacy|Lemaire|Auralee|Dries Van Noten|Dior Men|Acne Studios|Wooyoungmi"],["Contemporáneas","A.P.C.|Studio Nicholson|NN.07|Sunflower|Samsøe Samsøe|Officine Générale|Aimé Leon Dore|Wax London|Percival|Les Deux|Carhartt WIP|Rains|Séfr"],["Accesibles y calzado","Arket|COS|Uniqlo U|Massimo Dutti|Zara|Mango Man|New Balance|Salomon|Adidas Originals"]];
+function styleLink(label,url){const href=validUrl(url);return href?`<a href="${escapeHTML(href)}" target="_blank" rel="noopener noreferrer">${escapeHTML(label)}</a>`:escapeHTML(label);}
+function renderMensStyle(){
+ const panel=$("mens-style");
+ if(active!=="estilo"){panel.hidden=true;return;}
+ panel.hidden=false;
+ const open=panel.querySelector(".style-brands")?.open??false;
+ const d=mensStyle;
+ const radar=`<details class="style-brands" ${open?"open":""}><summary>Radar de marcas masculinas 2027</summary><p class="style-note">Selección editorial de marcas a seguir, no clasificación definitiva de popularidad.</p>${mensBrandGroups.map(([group,names])=>`<strong>${escapeHTML(group)}</strong><div class="style-brand-group">${names.split("|").map(name=>`<span>${escapeHTML(name)}</span>`).join("")}</div>`).join("")}</details>`;
+ const today=new Intl.DateTimeFormat("sv-SE",{timeZone:"Europe/Madrid"}).format(new Date());
+ panel.innerHTML=`<div class="style-heading"><h2 id="mens-style-title">MEN'S STYLE</h2><span class="style-date">${d?escapeHTML(new Date(d.date+"T12:00:00Z").toLocaleDateString("es-ES",{weekday:"long",day:"numeric",month:"long",year:"numeric",timeZone:"Europe/Madrid"})):""}</span></div>${d?`<p class="style-note">${d.date!==today?"Última edición disponible · ":""}${escapeHTML(d.note||"Tres looks de inspiración.")}</p><div class="style-looks">${d.looks.map(look=>`<article class="style-look">${validUrl(look.image)?`<img class="style-photo" src="${escapeHTML(validUrl(look.image))}" alt="${escapeHTML(look.title)} · referencia de inspiración" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;this.style.display='none'">`:""}<div class="style-look-content"><div class="style-occasion">${escapeHTML(look.occasion)}</div><h3>${escapeHTML(look.title)}</h3><div class="style-credit">${styleLink(look.imageSource||"Referencia visual",look.sourceUrl)}</div><ul>${(Array.isArray(look.pieces)?look.pieces:[]).map(piece=>`<li>${escapeHTML(piece)}</li>`).join("")}</ul><p><strong>Marcas:</strong> ${escapeHTML(look.brands)}</p><p><strong>La clave:</strong> ${escapeHTML(look.trend)}</p><p><strong>Alternativa:</strong> ${escapeHTML(look.alternative)}</p></div></article>`).join("")}</div>${d.spotlight?`<section class="style-spotlight"><div class="style-occasion">Marca del día</div><h3>${styleLink(d.spotlight.name,d.spotlight.url)}</h3><p>${escapeHTML(d.spotlight.description)}</p></section>`:""}${Array.isArray(d.sources)&&d.sources.length?`<div class="style-sources">Fuentes: ${d.sources.map(s=>styleLink(s.name,s.url)).join(" · ")}</div>`:""}`:`<p class="style-note">${mensStyleError?"No se pudo cargar la edición. Actualiza la página para volver a intentarlo.":"Cargando los tres looks…"}</p>`}${radar}`;
+}
+async function loadMensStyle(){
+ try{
+  const path="editions/mens-style.json";
+  const urls=["./"+path+"?ts="+Date.now(),"https://raw.githubusercontent.com/ovhuerga-debug/the-daily/refs/heads/main/"+path+"?ts="+Date.now()];
+  const items=await Promise.all(urls.map(async url=>{try{const r=await fetch(url,{cache:"no-store"});if(!r.ok)return null;const d=await r.json();return /^\d{4}-\d{2}-\d{2}$/.test(d.date)&&Array.isArray(d.looks)&&d.looks.length===3?d:null}catch{return null}}));
+  mensStyle=items.filter(Boolean).sort((a,b)=>b.date.localeCompare(a.date))[0]||null;
+  mensStyleError=!mensStyle;
+ }catch{mensStyleError=true}
+ renderMensStyle();
+}
+
 function render(){
 const isFront=active==="portada";
 const isPersonal=active==="mi-edicion";
@@ -1024,6 +1077,7 @@ $("front").hidden=!isFront;
 $("personal").hidden=!isPersonal;
 $("articles").hidden=isFront||isPersonal;
 $("tv-radar").hidden=active!=="television";
+renderMensStyle();
 if(isPersonal){renderPersonal();return;}
 renderRadar();
 if(isFront){
@@ -1244,6 +1298,7 @@ render();
 render();
 keepTabVisible();
 loadEdition();
+loadMensStyle();
 </script>
 
 </body>
