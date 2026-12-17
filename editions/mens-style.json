@@ -1,75 +1,84 @@
 {
-  "date": "2026-12-16",
-  "note": "Selección de inspiración de invierno · referencias visuales aproximadas (no son los conjuntos exactos).",
+  "date": "2026-12-17",
+  "note": "Madrid: 7–11 °C y lluvia, especialmente por la mañana. Adaptación invernal de tendencias; referencias editoriales, no conjuntos exactos.",
   "looks": [
     {
-      "title": "Parisian Creative",
+      "title": "Tokyo Layers",
       "occasion": "Trabajo creativo",
-      "image": "https://i.pinimg.com/originals/66/a3/ff/66a3ff6f77e9640f6778827d714592fd.jpg",
-      "imageSource": "Octobre Éditions / Pinterest",
-      "sourceUrl": "https://fr.pinterest.com/pin/manteau-hugh-marine-laine-octobre-ditions--371687775514085507/",
+      "image": "",
+      "imageSource": "Vogue Runway",
+      "sourceUrl": "https://www.vogue.com/fashion-shows/spring-2027-menswear/auralee/slideshow/collection",
       "pieces": [
-        "Abrigo de lana azul marino",
-        "Camisa Oxford blanca",
-        "Vaquero índigo recto",
-        "Mocasines marrón chocolate",
-        "Cinturón de piel"
+        "Gabardina impermeable gris topo",
+        "Cárdigan de cremallera azul petróleo",
+        "Camiseta blanca",
+        "Pantalón de lana gris recto",
+        "Botines de piel con suela de goma"
       ],
-      "brands": "AMI Paris · COS · A.P.C. · Massimo Dutti",
-      "trend": "Sastrería relajada con denim oscuro; profesional sin parecer de oficina.",
-      "alternative": "Abrigo y camisa de tu armario; COS o Massimo Dutti para completar."
+      "brands": "Auralee · COS · Arket",
+      "trend": "Punto con cremallera y sastrería relajada.",
+      "alternative": "Cárdigan Uniqlo y pantalón de vestir del armario."
     },
     {
-      "title": "Scandinavian Cool",
+      "title": "Rainy Copenhagen",
       "occasion": "Casual urbano",
-      "image": "https://cdn.clothbase.com/uploads/47477bf7-4fe1-4395-921e-068daf68cfd6/image.jpg",
-      "imageSource": "Brunello Cucinelli / Clothbase",
-      "sourceUrl": "https://clothbase.com/items/9eda7a56_brunello-cucinelli-striped-cable-knit-cashmere-sweater-off-white_brunello-cucinelli",
+      "image": "",
+      "imageSource": "British GQ",
+      "sourceUrl": "https://www.gq-magazine.co.uk/article/autumn-winter-2026-menswear-trends",
       "pieces": [
-        "Cazadora de ante marrón",
-        "Jersey crema",
-        "Pantalón azul marino de pinzas",
-        "Zapatillas retro blancas y grises"
+        "Parka impermeable verde oliva",
+        "Sudadera cruda lisa",
+        "Vaquero azul medio recto",
+        "Botas impermeables",
+        "Gorra azul marino"
       ],
-      "brands": "Our Legacy · Arket · NN.07 · New Balance",
-      "trend": "Texturas de invierno y proporciones amplias moderadas.",
-      "alternative": "Jersey Uniqlo y pantalón recto de Mango Man."
+      "brands": "Rains · Carhartt WIP · Levi’s",
+      "trend": "Capas utilitarias y denim relajado; adaptación práctica para lluvia.",
+      "alternative": "Impermeable y vaqueros propios; no hace falta comprar."
     },
     {
-      "title": "London Indie",
+      "title": "Burgundy After Dark",
       "occasion": "Cena o concierto",
-      "image": "https://imagescdn.simons.ca/images/9539-26101-40-A1_3/le-jean-indigo-profond-performance-b-coupe-droite-b.jpg?__=3",
-      "imageSource": "DUER / Simons",
-      "sourceUrl": "https://m.simons.ca/fr/vetements-homme/jeans/droits/le-jean-indigo-profond-performance-b-coupe-droite-b--9539-26101",
+      "image": "",
+      "imageSource": "Vogue Runway",
+      "sourceUrl": "https://www.vogue.com/article/mens-trends-spring-2027",
       "pieces": [
-        "Cazadora marrón de piel o ante",
-        "Camisa de rayas verticales azules",
-        "Vaquero azul recto",
-        "Mocasines chunky",
-        "Anillo plateado discreto"
+        "Abrigo camel",
+        "Polo de punto burdeos",
+        "Pantalón chocolate de pinzas",
+        "Botines Chelsea marrones",
+        "Broche metálico discreto opcional"
       ],
-      "brands": "Acne Studios · Percival · Levi’s · Dr. Martens",
-      "trend": "Rock británico y denim con un toque de sastrería.",
-      "alternative": "Vaquero azul y Dr. Martens de tu armario; camisa de Zara o Mango."
+      "brands": "Officine Générale · Massimo Dutti · Dr. Martens",
+      "trend": "Accesorios expresivos y sastrería fluida vistos en SS27; paleta invernal propuesta.",
+      "alternative": "Polo Mango y pantalón de vestir propio."
     }
   ],
   "spotlight": {
-    "name": "Our Legacy",
-    "description": "Marca sueca contemporánea para explorar por su denim, punto, cazadoras y siluetas relajadas.",
-    "url": "https://www.ourlegacy.com/"
+    "name": "Auralee",
+    "description": "La firma japonesa de Ryota Iwai mostró sastrería relajada y tejidos refinados en París el 23 de junio de 2026.",
+    "url": "https://www.vogue.com/fashion-shows/spring-2027-menswear/auralee"
   },
   "sources": [
     {
-      "name": "Referencias de estilo: Octobre Éditions",
-      "url": "https://fr.pinterest.com/pin/manteau-hugh-marine-laine-octobre-ditions--371687775514085507/"
+      "name": "Vogue Runway SS27",
+      "url": "https://www.vogue.com/article/mens-trends-spring-2027"
     },
     {
-      "name": "Clothbase",
-      "url": "https://clothbase.com/items/9eda7a56_brunello-cucinelli-striped-cable-knit-cashmere-sweater-off-white_brunello-cucinelli"
+      "name": "British GQ otoño-invierno 2026",
+      "url": "https://www.gq-magazine.co.uk/article/autumn-winter-2026-menswear-trends"
     },
     {
-      "name": "Simons",
-      "url": "https://m.simons.ca/fr/vetements-homme/jeans/droits/le-jean-indigo-profond-performance-b-coupe-droite-b--9539-26101"
+      "name": "Esquire punto de invierno",
+      "url": "https://www.esquire.com/style/mens-fashion/g74588956/shawl-collar-cardigans-for-men/"
+    },
+    {
+      "name": "Vogue street style",
+      "url": "https://www.vogue.com/article/the-9-hottest-street-style-trends-from-the-spring-2027-menswear-season"
+    },
+    {
+      "name": "Previsión AEMET vía Guía Oficial Madrid",
+      "url": "https://www.guiaoficialmadrid.com/en/information/madrid-weather/"
     }
   ]
 }
