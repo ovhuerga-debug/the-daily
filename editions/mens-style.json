@@ -1,84 +1,88 @@
 {
-  "date": "2026-12-17",
-  "note": "Madrid: 7–11 °C y lluvia, especialmente por la mañana. Adaptación invernal de tendencias; referencias editoriales, no conjuntos exactos.",
+  "date": "2026-12-18",
+  "note": "Madrid 7–11 °C; lluvia generalizada por la mañana, aislada después. Referencias editoriales de inspiración, no conjuntos exactos.",
   "looks": [
     {
-      "title": "Tokyo Layers",
+      "title": "British Texture",
       "occasion": "Trabajo creativo",
       "image": "",
-      "imageSource": "Vogue Runway",
-      "sourceUrl": "https://www.vogue.com/fashion-shows/spring-2027-menswear/auralee/slideshow/collection",
+      "imageSource": "Esquire",
+      "sourceUrl": "https://www.esquire.com/style/mens-fashion/a74274855/corduroy-guide-for-men/",
       "pieces": [
-        "Gabardina impermeable gris topo",
-        "Cárdigan de cremallera azul petróleo",
-        "Camiseta blanca",
-        "Pantalón de lana gris recto",
-        "Botines de piel con suela de goma"
+        "Chaquetón marinero azul marino",
+        "Camisa de rayas verticales azul y blanco",
+        "Jersey fino verde pistacho",
+        "Pantalón de pana tabaco recto",
+        "Botines marrones de suela de goma"
       ],
-      "brands": "Auralee · COS · Arket",
-      "trend": "Punto con cremallera y sastrería relajada.",
-      "alternative": "Cárdigan Uniqlo y pantalón de vestir del armario."
+      "brands": "Paul Smith · COS · Massimo Dutti",
+      "trend": "Pana actual en invierno 2026; pistacho visto en SS27, adaptación invernal.",
+      "alternative": "Camisa propia y chinos beige si no tienes pana."
     },
     {
-      "title": "Rainy Copenhagen",
+      "title": "City Utility",
       "occasion": "Casual urbano",
       "image": "",
       "imageSource": "British GQ",
       "sourceUrl": "https://www.gq-magazine.co.uk/article/autumn-winter-2026-menswear-trends",
       "pieces": [
-        "Parka impermeable verde oliva",
-        "Sudadera cruda lisa",
-        "Vaquero azul medio recto",
-        "Botas impermeables",
-        "Gorra azul marino"
+        "Cazadora técnica azul marino con capucha",
+        "Polo rugby liso color crema con cuello azul",
+        "Pantalón cargo gris pizarra recto",
+        "Zapatillas impermeables grises",
+        "Gorro estructurado azul"
       ],
-      "brands": "Rains · Carhartt WIP · Levi’s",
-      "trend": "Capas utilitarias y denim relajado; adaptación práctica para lluvia.",
-      "alternative": "Impermeable y vaqueros propios; no hace falta comprar."
+      "brands": "Rains · Carhartt WIP · Salomon",
+      "trend": "Rugby y accesorios estructurados actuales; versión sin rayas horizontales.",
+      "alternative": "Polo grueso y pantalón recto propios; botas impermeables."
     },
     {
-      "title": "Burgundy After Dark",
+      "title": "Midnight Tailoring",
       "occasion": "Cena o concierto",
       "image": "",
       "imageSource": "Vogue Runway",
-      "sourceUrl": "https://www.vogue.com/article/mens-trends-spring-2027",
+      "sourceUrl": "https://www.vogue.com/fashion-shows/spring-2027-menswear/paul-smith",
       "pieces": [
-        "Abrigo camel",
-        "Polo de punto burdeos",
-        "Pantalón chocolate de pinzas",
-        "Botines Chelsea marrones",
-        "Broche metálico discreto opcional"
+        "Abrigo gris antracita",
+        "Americana azul marino desestructurada",
+        "Camisa blanca abierta al cuello",
+        "Pantalón de vestir azul marino recto",
+        "Mocasines marrones de suela de goma"
       ],
-      "brands": "Officine Générale · Massimo Dutti · Dr. Martens",
-      "trend": "Accesorios expresivos y sastrería fluida vistos en SS27; paleta invernal propuesta.",
-      "alternative": "Polo Mango y pantalón de vestir propio."
+      "brands": "Paul Smith · Officine Générale · Zara",
+      "trend": "Sastrería relajada confirmada en pasarela SS27; adaptación al frío.",
+      "alternative": "Americana y camisa propias, sin necesidad de traje nuevo."
     }
   ],
   "spotlight": {
-    "name": "Auralee",
-    "description": "La firma japonesa de Ryota Iwai mostró sastrería relajada y tejidos refinados en París el 23 de junio de 2026.",
-    "url": "https://www.vogue.com/fashion-shows/spring-2027-menswear/auralee"
+    "name": "Paul Smith",
+    "description": "Colección SS27 presentada el 20 de junio de 2026 en Milán: sastrería relajada y clásicos con personalidad.",
+    "url": "https://www.vogue.com/fashion-shows/spring-2027-menswear/paul-smith"
   },
   "sources": [
     {
-      "name": "Vogue Runway SS27",
-      "url": "https://www.vogue.com/article/mens-trends-spring-2027"
+      "name": "AEMET",
+      "url": "https://www.aemet.es/en/eltiempo/prediccion/espana?k=mad&w=11"
     },
     {
-      "name": "British GQ otoño-invierno 2026",
+      "name": "Esquire",
+      "url": "https://www.esquire.com/style/mens-fashion/a74274855/corduroy-guide-for-men/"
+    },
+    {
+      "name": "British GQ",
       "url": "https://www.gq-magazine.co.uk/article/autumn-winter-2026-menswear-trends"
     },
     {
-      "name": "Esquire punto de invierno",
-      "url": "https://www.esquire.com/style/mens-fashion/g74588956/shawl-collar-cardigans-for-men/"
+      "name": "Vogue Runway",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-menswear/paul-smith"
     },
     {
-      "name": "Vogue street style",
-      "url": "https://www.vogue.com/article/the-9-hottest-street-style-trends-from-the-spring-2027-menswear-season"
+      "name": "Vogue Street Style",
+      "url": "https://www.vogue.com/slideshow/the-best-street-style-photos-from-the-spring-2027-menswear-shows-in-milan"
     },
     {
-      "name": "Previsión AEMET vía Guía Oficial Madrid",
-      "url": "https://www.guiaoficialmadrid.com/en/information/madrid-weather/"
+      "name": "GQ 17 diciembre",
+      "url": "https://www.gq.com/story/structured-hat-beanie-trend"
     }
   ]
 }
