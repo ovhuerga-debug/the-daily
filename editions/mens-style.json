@@ -1,88 +1,88 @@
 {
-  "date": "2026-12-18",
-  "note": "Madrid 7–11 °C; lluvia generalizada por la mañana, aislada después. Referencias editoriales de inspiración, no conjuntos exactos.",
+  "date": "2026-12-20",
+  "note": "Madrid 5–12 °C, intervalos nubosos; previsiones discrepantes sobre lluvia débil. Fotografías de inspiración, no prendas exactas.",
   "looks": [
     {
-      "title": "British Texture",
+      "title": "Paris in Butter",
       "occasion": "Trabajo creativo",
       "image": "",
-      "imageSource": "Esquire",
-      "sourceUrl": "https://www.esquire.com/style/mens-fashion/a74274855/corduroy-guide-for-men/",
+      "imageSource": "Vogue Runway",
+      "sourceUrl": "https://www.vogue.com/article/mens-trends-spring-2027",
       "pieces": [
-        "Chaquetón marinero azul marino",
-        "Camisa de rayas verticales azul y blanco",
-        "Jersey fino verde pistacho",
-        "Pantalón de pana tabaco recto",
-        "Botines marrones de suela de goma"
+        "Abrigo azul marino largo",
+        "Jersey amarillo mantequilla",
+        "Camisa blanca",
+        "Pantalón gris perla de pinzas recto",
+        "Derbies marrones"
       ],
-      "brands": "Paul Smith · COS · Massimo Dutti",
-      "trend": "Pana actual en invierno 2026; pistacho visto en SS27, adaptación invernal.",
-      "alternative": "Camisa propia y chinos beige si no tienes pana."
+      "brands": "COS · AMI Paris · Arket",
+      "trend": "Amarillo y sastrería fluida vistos en SS27; adaptación al frío.",
+      "alternative": "Jersey crema y pantalón propio; COS o Uniqlo."
     },
     {
-      "title": "City Utility",
+      "title": "Soho Double Denim",
       "occasion": "Casual urbano",
       "image": "",
-      "imageSource": "British GQ",
-      "sourceUrl": "https://www.gq-magazine.co.uk/article/autumn-winter-2026-menswear-trends",
+      "imageSource": "Vogue Business",
+      "sourceUrl": "https://www.vogue.com/article/6-menswear-trend-predictions-for-spring-summer-2027",
       "pieces": [
-        "Cazadora técnica azul marino con capucha",
-        "Polo rugby liso color crema con cuello azul",
-        "Pantalón cargo gris pizarra recto",
-        "Zapatillas impermeables grises",
-        "Gorro estructurado azul"
+        "Cazadora vaquera índigo",
+        "Vaquero azul oscuro recto",
+        "Jersey blanco de merino",
+        "Abrigo gris de lana",
+        "Zapatillas retro crema"
       ],
-      "brands": "Rains · Carhartt WIP · Salomon",
-      "trend": "Rugby y accesorios estructurados actuales; versión sin rayas horizontales.",
-      "alternative": "Polo grueso y pantalón recto propios; botas impermeables."
+      "brands": "Acne Studios · A.P.C. · Levi’s · Adidas Originals",
+      "trend": "Denim oscuro pulido, continuidad prevista para 2027.",
+      "alternative": "Combina tus vaqueros y una cazadora denim; usa zapatillas propias."
     },
     {
-      "title": "Midnight Tailoring",
-      "occasion": "Cena o concierto",
+      "title": "London Gallery Night",
+      "occasion": "Cena/evento/concierto",
       "image": "",
-      "imageSource": "Vogue Runway",
-      "sourceUrl": "https://www.vogue.com/fashion-shows/spring-2027-menswear/paul-smith",
+      "imageSource": "Vogue Street Style",
+      "sourceUrl": "https://www.vogue.com/article/the-9-hottest-street-style-trends-from-the-spring-2027-menswear-season",
       "pieces": [
-        "Abrigo gris antracita",
-        "Americana azul marino desestructurada",
-        "Camisa blanca abierta al cuello",
-        "Pantalón de vestir azul marino recto",
-        "Mocasines marrones de suela de goma"
+        "Abrigo chocolate de lana",
+        "Camisa azul celeste",
+        "Pantalón crema de lana recto",
+        "Pañuelo burdeos al cuello",
+        "Botines marrones"
       ],
-      "brands": "Paul Smith · Officine Générale · Zara",
-      "trend": "Sastrería relajada confirmada en pasarela SS27; adaptación al frío.",
-      "alternative": "Americana y camisa propias, sin necesidad de traje nuevo."
+      "brands": "Dries Van Noten · Massimo Dutti · Séfr",
+      "trend": "Pañuelos vistos en pasarela y calle SS27; paleta propuesta de estilismo.",
+      "alternative": "Camisa y pantalón propios; pañuelo de Mango o Zara."
     }
   ],
   "spotlight": {
-    "name": "Paul Smith",
-    "description": "Colección SS27 presentada el 20 de junio de 2026 en Milán: sastrería relajada y clásicos con personalidad.",
-    "url": "https://www.vogue.com/fashion-shows/spring-2027-menswear/paul-smith"
+    "name": "Acne Studios",
+    "description": "Firma sueca que reinterpreta denim y sastrería; colección SS27 presentada el 24 de junio de 2026.",
+    "url": "https://www.vogue.com/fashion-shows/spring-2027-menswear/acne-studios"
   },
   "sources": [
     {
-      "name": "AEMET",
-      "url": "https://www.aemet.es/en/eltiempo/prediccion/espana?k=mad&w=11"
-    },
-    {
-      "name": "Esquire",
-      "url": "https://www.esquire.com/style/mens-fashion/a74274855/corduroy-guide-for-men/"
-    },
-    {
-      "name": "British GQ",
-      "url": "https://www.gq-magazine.co.uk/article/autumn-winter-2026-menswear-trends"
+      "name": "Tiempo Madrid",
+      "url": "https://www.lavanguardia.com/eltiempo/madrid"
     },
     {
       "name": "Vogue Runway",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-menswear/paul-smith"
+      "url": "https://www.vogue.com/article/mens-trends-spring-2027"
+    },
+    {
+      "name": "Vogue Business",
+      "url": "https://www.vogue.com/article/6-menswear-trend-predictions-for-spring-summer-2027"
     },
     {
       "name": "Vogue Street Style",
-      "url": "https://www.vogue.com/slideshow/the-best-street-style-photos-from-the-spring-2027-menswear-shows-in-milan"
+      "url": "https://www.vogue.com/article/the-9-hottest-street-style-trends-from-the-spring-2027-menswear-season"
     },
     {
-      "name": "GQ 17 diciembre",
-      "url": "https://www.gq.com/story/structured-hat-beanie-trend"
+      "name": "Esquire",
+      "url": "https://www.esquire.com/style/mens-fashion/a74662731/winter-clothes-for-men/"
+    },
+    {
+      "name": "Acne Studios SS27",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-menswear/acne-studios"
     }
   ]
 }
