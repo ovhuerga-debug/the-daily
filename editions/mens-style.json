@@ -1,68 +1,72 @@
 {
-  "date": "2026-12-20",
-  "note": "Madrid 5–12 °C, intervalos nubosos; previsiones discrepantes sobre lluvia débil. Fotografías de inspiración, no prendas exactas.",
+  "date": "2026-12-21",
+  "note": "Madrid 7–9 °C según previsión AEMET reproducida por Madrid Información; nuboso y posible lluvia. Referencias editoriales, no prendas exactas.",
   "looks": [
     {
-      "title": "Paris in Butter",
+      "title": "Paris Pinstripe",
       "occasion": "Trabajo creativo",
-      "image": "",
-      "imageSource": "Vogue Runway",
-      "sourceUrl": "https://www.vogue.com/article/mens-trends-spring-2027",
-      "pieces": [
-        "Abrigo azul marino largo",
-        "Jersey amarillo mantequilla",
-        "Camisa blanca",
-        "Pantalón gris perla de pinzas recto",
-        "Derbies marrones"
-      ],
-      "brands": "COS · AMI Paris · Arket",
-      "trend": "Amarillo y sastrería fluida vistos en SS27; adaptación al frío.",
-      "alternative": "Jersey crema y pantalón propio; COS o Uniqlo."
-    },
-    {
-      "title": "Soho Double Denim",
-      "occasion": "Casual urbano",
       "image": "",
       "imageSource": "Vogue Business",
       "sourceUrl": "https://www.vogue.com/article/6-menswear-trend-predictions-for-spring-summer-2027",
       "pieces": [
-        "Cazadora vaquera índigo",
-        "Vaquero azul oscuro recto",
-        "Jersey blanco de merino",
-        "Abrigo gris de lana",
-        "Zapatillas retro crema"
+        "Abrigo balmacaan camel",
+        "Camisa blanca Oxford",
+        "Cárdigan azul marino de cuello redondo",
+        "Pantalón azul marino de raya diplomática recto",
+        "Derbies burdeos con suela de goma"
       ],
-      "brands": "Acne Studios · A.P.C. · Levi’s · Adidas Originals",
-      "trend": "Denim oscuro pulido, continuidad prevista para 2027.",
-      "alternative": "Combina tus vaqueros y una cazadora denim; usa zapatillas propias."
+      "brands": "COS · AMI Paris · Arket",
+      "trend": "Raya diplomática y sastrería relajada: señales comerciales y de pasarela; adaptación invernal.",
+      "alternative": "Camisa propia y pantalón azul de vestir; abrigo Uniqlo."
     },
     {
-      "title": "London Gallery Night",
+      "title": "Soho Cherry",
+      "occasion": "Casual urbano",
+      "image": "",
+      "imageSource": "GQ",
+      "sourceUrl": "https://www.gq.com/story/best-mens-zip-up-sweaters",
+      "pieces": [
+        "Cazadora acolchada corta crema",
+        "Cárdigan rojo cereza con cremallera",
+        "Camiseta blanca térmica",
+        "Vaquero azul medio recto",
+        "Zapatillas retro de piel blancas"
+      ],
+      "brands": "Uniqlo : C · Levi’s · Adidas Originals",
+      "trend": "Punto con cremallera actual; acentos de color previstos para 2027.",
+      "alternative": "Vaqueros propios y jersey rojo; calzado impermeable si llueve."
+    },
+    {
+      "title": "London Three Button",
       "occasion": "Cena/evento/concierto",
       "image": "",
-      "imageSource": "Vogue Street Style",
-      "sourceUrl": "https://www.vogue.com/article/the-9-hottest-street-style-trends-from-the-spring-2027-menswear-season",
+      "imageSource": "Vogue Runway",
+      "sourceUrl": "https://www.vogue.com/article/mens-trends-spring-2027",
       "pieces": [
-        "Abrigo chocolate de lana",
-        "Camisa azul celeste",
-        "Pantalón crema de lana recto",
-        "Pañuelo burdeos al cuello",
-        "Botines marrones"
+        "Abrigo gris oscuro de lana",
+        "Americana chocolate de tres botones",
+        "Jersey fino azul hielo",
+        "Pantalón azul marino recto",
+        "Mocasines marrones con suela gruesa"
       ],
-      "brands": "Dries Van Noten · Massimo Dutti · Séfr",
-      "trend": "Pañuelos vistos en pasarela y calle SS27; paleta propuesta de estilismo.",
-      "alternative": "Camisa y pantalón propios; pañuelo de Mango o Zara."
+      "brands": "Our Legacy · Massimo Dutti · Dr. Martens",
+      "trend": "Americana de tres botones vista en SS27; contraste cromático propuesto.",
+      "alternative": "Americana propia y jersey azul claro; usa tus mocasines."
     }
   ],
   "spotlight": {
-    "name": "Acne Studios",
-    "description": "Firma sueca que reinterpreta denim y sastrería; colección SS27 presentada el 24 de junio de 2026.",
-    "url": "https://www.vogue.com/fashion-shows/spring-2027-menswear/acne-studios"
+    "name": "Our Legacy",
+    "description": "Firma sueca cuya colección SS27 explora subculturas musicales británicas y texturas discretas.",
+    "url": "https://www.vogue.com/fashion-shows/spring-2027-menswear/our-legacy"
   },
   "sources": [
     {
-      "name": "Tiempo Madrid",
-      "url": "https://www.lavanguardia.com/eltiempo/madrid"
+      "name": "AEMET",
+      "url": "https://www.aemet.es/es/eltiempo/prediccion/espana?p=28&w="
+    },
+    {
+      "name": "Madrid Información",
+      "url": "https://madridinformacion.com/el-tiempo-lunes-jueves-madrid/"
     },
     {
       "name": "Vogue Runway",
@@ -73,16 +77,20 @@
       "url": "https://www.vogue.com/article/6-menswear-trend-predictions-for-spring-summer-2027"
     },
     {
-      "name": "Vogue Street Style",
-      "url": "https://www.vogue.com/article/the-9-hottest-street-style-trends-from-the-spring-2027-menswear-season"
+      "name": "GQ",
+      "url": "https://www.gq.com/story/best-mens-zip-up-sweaters"
     },
     {
       "name": "Esquire",
-      "url": "https://www.esquire.com/style/mens-fashion/a74662731/winter-clothes-for-men/"
+      "url": "https://www.esquire.com/style/mens-fashion/a74722129/best-balmacaan-coats/"
     },
     {
-      "name": "Acne Studios SS27",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-menswear/acne-studios"
+      "name": "Street Style",
+      "url": "https://www.vogue.com/slideshow/the-best-street-style-photos-from-the-spring-2027-menswear-shows-in-paris"
+    },
+    {
+      "name": "Our Legacy",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-menswear/our-legacy"
     }
   ]
 }
