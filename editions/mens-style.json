@@ -1,72 +1,68 @@
 {
-  "date": "2026-12-21",
-  "note": "Madrid 7–9 °C según previsión AEMET reproducida por Madrid Información; nuboso y posible lluvia. Referencias editoriales, no prendas exactas.",
+  "date": "2026-12-22",
+  "note": "Madrid 7–11 °C según AEMET, nuboso, viento moderado y posible lluvia débil. Fotografías de inspiración en chat; enlaces editoriales, no prendas exactas.",
   "looks": [
     {
-      "title": "Paris Pinstripe",
+      "title": "Paris Lilac",
       "occasion": "Trabajo creativo",
       "image": "",
-      "imageSource": "Vogue Business",
-      "sourceUrl": "https://www.vogue.com/article/6-menswear-trend-predictions-for-spring-summer-2027",
+      "imageSource": "Vogue Runway",
+      "sourceUrl": "https://www.vogue.com/fashion-shows/spring-2027-menswear/christophe-lemaire",
       "pieces": [
-        "Abrigo balmacaan camel",
-        "Camisa blanca Oxford",
-        "Cárdigan azul marino de cuello redondo",
-        "Pantalón azul marino de raya diplomática recto",
-        "Derbies burdeos con suela de goma"
+        "Abrigo azul marino de lana",
+        "Camisa de rayas verticales blancas y lilas",
+        "Jersey fino gris perla de cuello en V",
+        "Pantalón chocolate recto de lana",
+        "Derbies marrones con suela de goma"
       ],
-      "brands": "COS · AMI Paris · Arket",
-      "trend": "Raya diplomática y sastrería relajada: señales comerciales y de pasarela; adaptación invernal.",
-      "alternative": "Camisa propia y pantalón azul de vestir; abrigo Uniqlo."
+      "brands": "Lemaire · COS · Massimo Dutti",
+      "trend": "Capas de color suave y violeta vistas en Lemaire SS27; adaptación invernal de silueta recta.",
+      "alternative": "Camisa de rayas propia y jersey gris; pantalón de vestir existente."
     },
     {
-      "title": "Soho Cherry",
+      "title": "Copenhagen Cream",
       "occasion": "Casual urbano",
       "image": "",
-      "imageSource": "GQ",
-      "sourceUrl": "https://www.gq.com/story/best-mens-zip-up-sweaters",
+      "imageSource": "Esquire",
+      "sourceUrl": "https://www.esquire.com/style/mens-fashion/a71593110/how-to-wear-white-pants/",
       "pieces": [
-        "Cazadora acolchada corta crema",
-        "Cárdigan rojo cereza con cremallera",
-        "Camiseta blanca térmica",
-        "Vaquero azul medio recto",
-        "Zapatillas retro de piel blancas"
+        "Cazadora de lana azul marino a la cadera",
+        "Sudadera verde esmeralda lisa",
+        "Camiseta blanca",
+        "Denim crudo recto relajado",
+        "Zapatillas retro de piel crema"
       ],
-      "brands": "Uniqlo : C · Levi’s · Adidas Originals",
-      "trend": "Punto con cremallera actual; acentos de color previstos para 2027.",
-      "alternative": "Vaqueros propios y jersey rojo; calzado impermeable si llueve."
+      "brands": "Arket · NN.07 · Levi’s · Adidas Originals",
+      "trend": "Pantalón claro en invierno respaldado por Esquire; color intenso como previsión SS27.",
+      "alternative": "Sudadera propia y chinos piedra; calzado resistente al agua si llueve."
     },
     {
-      "title": "London Three Button",
+      "title": "London Silver",
       "occasion": "Cena/evento/concierto",
       "image": "",
       "imageSource": "Vogue Runway",
       "sourceUrl": "https://www.vogue.com/article/mens-trends-spring-2027",
       "pieces": [
-        "Abrigo gris oscuro de lana",
-        "Americana chocolate de tres botones",
-        "Jersey fino azul hielo",
-        "Pantalón azul marino recto",
-        "Mocasines marrones con suela gruesa"
+        "Abrigo largo azul noche",
+        "Polo de punto fino color ciruela",
+        "Vaquero índigo oscuro recto sin rotos",
+        "Botines Chelsea chocolate",
+        "Broche plateado discreto opcional"
       ],
-      "brands": "Our Legacy · Massimo Dutti · Dr. Martens",
-      "trend": "Americana de tres botones vista en SS27; contraste cromático propuesto.",
-      "alternative": "Americana propia y jersey azul claro; usa tus mocasines."
+      "brands": "Séfr · A.P.C. · Massimo Dutti",
+      "trend": "Broches y denim reinterpretado vistos en SS27; combinación nocturna propia.",
+      "alternative": "Polo de punto y vaqueros propios; prescinde del broche."
     }
   ],
   "spotlight": {
-    "name": "Our Legacy",
-    "description": "Firma sueca cuya colección SS27 explora subculturas musicales británicas y texturas discretas.",
-    "url": "https://www.vogue.com/fashion-shows/spring-2027-menswear/our-legacy"
+    "name": "Lemaire",
+    "description": "Colección SS27 del 25 de junio: capas ligeras, tonos violeta y beige y denim lacado; inspiración de lujo discreto.",
+    "url": "https://www.vogue.com/fashion-shows/spring-2027-menswear/christophe-lemaire"
   },
   "sources": [
     {
       "name": "AEMET",
       "url": "https://www.aemet.es/es/eltiempo/prediccion/espana?p=28&w="
-    },
-    {
-      "name": "Madrid Información",
-      "url": "https://madridinformacion.com/el-tiempo-lunes-jueves-madrid/"
     },
     {
       "name": "Vogue Runway",
@@ -77,20 +73,20 @@
       "url": "https://www.vogue.com/article/6-menswear-trend-predictions-for-spring-summer-2027"
     },
     {
+      "name": "Street Style",
+      "url": "https://www.vogue.com/article/the-9-hottest-street-style-trends-from-the-spring-2027-menswear-season"
+    },
+    {
       "name": "GQ",
-      "url": "https://www.gq.com/story/best-mens-zip-up-sweaters"
+      "url": "https://www.gq.com/gallery/best-new-menswear-to-buy-this-week-12-04-26"
     },
     {
       "name": "Esquire",
-      "url": "https://www.esquire.com/style/mens-fashion/a74722129/best-balmacaan-coats/"
+      "url": "https://www.esquire.com/style/mens-fashion/a71593110/how-to-wear-white-pants/"
     },
     {
-      "name": "Street Style",
-      "url": "https://www.vogue.com/slideshow/the-best-street-style-photos-from-the-spring-2027-menswear-shows-in-paris"
-    },
-    {
-      "name": "Our Legacy",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-menswear/our-legacy"
+      "name": "Lemaire",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-menswear/christophe-lemaire"
     }
   ]
 }
