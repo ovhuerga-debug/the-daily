@@ -1,88 +1,89 @@
 {
-  "date": "2026-12-24",
-  "note": "Nochebuena: Madrid 1–14 °C, despejado, sin lluvia prevista. Inspiración en el estilo real de Oscar: preppy urbano, capas y color. Imágenes directas no verificadas.",
+  "date": "2026-12-27",
+  "note": "Madrid 1–13 °C según AEMET, nubes altas y sin lluvia prevista según RTVE. Capas de lana y bufanda por la mañana. Propuestas personales, imágenes directas no verificadas.",
   "looks": [
     {
-      "title": "Chelsea Blue",
+      "title": "Madison Avenue",
       "occasion": "Trabajo creativo",
       "image": "",
       "imageSource": "Vogue Runway",
-      "sourceUrl": "https://www.vogue.com/fashion-shows/spring-2027-menswear/ralph-lauren",
+      "sourceUrl": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/brooks-brothers",
       "pieces": [
-        "Chaquetón marinero azul marino",
-        "Camisa de rayas verticales azules y blancas",
-        "Jersey verde botella de cuello redondo",
-        "Vaquero azul recto",
+        "Abrigo gris marengo",
+        "Jersey crema de ochos",
+        "Camisa de rayas verticales rosa y blanco",
+        "Vaquero índigo recto",
         "Botas coñac"
       ],
-      "brands": "Polo Ralph Lauren · Gant · Hackett",
-      "trend": "Preppy colorido y denim vistos en Ralph Lauren SS27; adaptación invernal.",
-      "alternative": "Reutiliza tu chaquetón y botas de la foto, camisa de rayas y vaqueros."
+      "brands": "Brooks Brothers · Gant · Levi’s",
+      "trend": "Preppy, punto de ochos y Oxford de rayas vistos en colección primavera 2027; adaptación invernal.",
+      "alternative": "Camisa de rayas y vaqueros propios; jersey crema de Uniqlo si falta."
     },
     {
-      "title": "Copenhagen Cobalt",
+      "title": "Sunday Rouge",
       "occasion": "Casual urbano",
       "image": "",
-      "imageSource": "GQ",
-      "sourceUrl": "https://www.gq.com/story/the-best-corduroy-pants",
+      "imageSource": "Vogue Runway",
+      "sourceUrl": "https://www.vogue.com/fashion-shows/spring-2027-menswear/ami",
       "pieces": [
-        "Cazadora acolchada azul marino",
-        "Jersey azul cobalto de media cremallera",
-        "Camiseta blanca",
-        "Pantalón de pana fina crema recto",
-        "Zapatillas retro blancas"
+        "Chaquetón azul marino",
+        "Cárdigan rojo de botones",
+        "Camiseta blanca térmica",
+        "Chinos gris claro rectos",
+        "Zapatillas crema",
+        "Bufanda azul"
       ],
-      "brands": "NN.07 · Uniqlo · Adidas Originals",
-      "trend": "Pana recta recomendada por GQ en 2026; combinación de color propia, no previsión confirmada.",
-      "alternative": "Chinos claros y jersey de color propios; añade bufanda para la mañana."
+      "brands": "AMI Paris · COS · New Balance",
+      "trend": "Rojo y marino presentes en AMI primavera 2027; combinación personal.",
+      "alternative": "Reutiliza el jersey rojo de cremallera y chaquetón de tu foto."
     },
     {
-      "title": "Christmas Bordeaux",
+      "title": "Midnight Espresso",
       "occasion": "Cena/evento/concierto",
       "image": "",
       "imageSource": "Esquire",
-      "sourceUrl": "https://www.esquire.com/style/mens-fashion/g69999404/best-blazer-for-men/",
+      "sourceUrl": "https://www.esquire.com/style/mens-fashion/a74662731/winter-clothes-for-men/",
       "pieces": [
-        "Abrigo de lana camel",
-        "Americana de terciopelo burdeos",
-        "Camisa blanca abierta",
-        "Vaquero índigo oscuro recto",
-        "Mocasines marrones"
+        "Abrigo largo azul noche",
+        "Americana gris de espiga",
+        "Jersey chocolate de cuello alto",
+        "Pantalón crema de lana recto",
+        "Botines Chelsea marrones"
       ],
-      "brands": "Reiss · Massimo Dutti · Dr. Martens",
-      "trend": "Terciopelo festivo recomendado por Esquire en 2026; propuesta de Nochebuena sin traje.",
-      "alternative": "Americana azul marino propia con jersey granate fino en lugar del terciopelo."
+      "brands": "Suitsupply · Massimo Dutti · Reiss",
+      "trend": "Cuello alto y capas de punto recomendados por Esquire para invierno 2026.",
+      "alternative": "Americana propia y jersey de cuello alto; chinos claros con capa térmica si no tienes lana."
     }
   ],
   "spotlight": {
-    "name": "NN.07",
-    "description": "Marca de inspiración escandinava con punto de merino, cárdigans y cortes relajados fáciles de incorporar a un armario preppy urbano.",
-    "url": "https://www.nn07.com/en/ww/knitwear"
+    "name": "Suitsupply",
+    "description": "Sastrería contemporánea y punto de lana merina para combinar con denim y chinos.",
+    "url": "https://suitsupply.com/en-es/men/knitwear?oosPID=SW2261"
   },
   "sources": [
     {
-      "name": "AEMET / Telemadrid",
-      "url": "https://www.telemadrid.es/noticias/madrid/dia-nochebuena-soleado-madrid-minimas_1_2892001.amp.html"
+      "name": "AEMET",
+      "url": "https://www.aemet.es/es/eltiempo/prediccion/espana?p=28&w="
     },
     {
-      "name": "Vogue Runway",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-menswear/ralph-lauren"
+      "name": "RTVE",
+      "url": "https://www.rtve.es/eltiempo/localidades/madrid/39482.shtml?origen=app"
     },
     {
-      "name": "GQ",
-      "url": "https://www.gq.com/story/the-best-corduroy-pants"
+      "name": "Vogue Runway AMI",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-menswear/ami"
+    },
+    {
+      "name": "Vogue Runway Brooks Brothers",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/brooks-brothers"
     },
     {
       "name": "Esquire",
-      "url": "https://www.esquire.com/style/mens-fashion/g69999404/best-blazer-for-men/"
+      "url": "https://www.esquire.com/style/mens-fashion/a74662731/winter-clothes-for-men/"
     },
     {
-      "name": "Vogue Street Style",
-      "url": "https://www.vogue.com/slideshow/the-best-street-style-photos-from-the-spring-2027-menswear-shows-in-milan"
-    },
-    {
-      "name": "NN.07",
-      "url": "https://www.nn07.com/en/ww/knitwear"
+      "name": "Suitsupply",
+      "url": "https://suitsupply.com/en-es/men/knitwear?oosPID=SW2261"
     }
   ]
 }
