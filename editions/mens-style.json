@@ -1,89 +1,97 @@
 {
-  "date": "2026-12-27",
-  "note": "Madrid 1–13 °C según AEMET, nubes altas y sin lluvia prevista según RTVE. Capas de lana y bufanda por la mañana. Propuestas personales, imágenes directas no verificadas.",
+  "date": "2026-12-28",
+  "note": "Madrid: máxima 14–15 °C, mínimas dispares de 3–8 °C según fuentes, 0 % de lluvia. Abrigo por la mañana y capas desmontables. Imágenes directas no verificadas.",
   "looks": [
     {
-      "title": "Madison Avenue",
+      "title": "Blue Note",
       "occasion": "Trabajo creativo",
       "image": "",
-      "imageSource": "Vogue Runway",
-      "sourceUrl": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/brooks-brothers",
+      "imageSource": "Inspiración editorial GQ",
+      "sourceUrl": "https://www.gq.com/story/best-denim-shirts-for-men",
       "pieces": [
-        "Abrigo gris marengo",
-        "Jersey crema de ochos",
-        "Camisa de rayas verticales rosa y blanco",
-        "Vaquero índigo recto",
-        "Botas coñac"
+        "Abrigo de lana azul marino",
+        "Camisa chambray azul claro",
+        "Jersey fino amarillo mostaza luminoso",
+        "Pantalón azul marino de pinzas recto",
+        "Mocasines de piel marrón"
       ],
-      "brands": "Brooks Brothers · Gant · Levi’s",
-      "trend": "Preppy, punto de ochos y Oxford de rayas vistos en colección primavera 2027; adaptación invernal.",
-      "alternative": "Camisa de rayas y vaqueros propios; jersey crema de Uniqlo si falta."
+      "brands": "A.P.C. · COS · Dr. Martens",
+      "trend": "GQ documenta la camisa denim con sastrería en 2026; combinación cromática propia.",
+      "alternative": "Camisa azul o blanca propia, jersey de color y pantalón de vestir; Uniqlo si falta punto."
     },
     {
-      "title": "Sunday Rouge",
+      "title": "Indigo Club",
       "occasion": "Casual urbano",
       "image": "",
-      "imageSource": "Vogue Runway",
-      "sourceUrl": "https://www.vogue.com/fashion-shows/spring-2027-menswear/ami",
+      "imageSource": "Inspiración editorial GQ",
+      "sourceUrl": "https://www.gq.com/story/shirt-jackets-for-men",
       "pieces": [
-        "Chaquetón azul marino",
-        "Cárdigan rojo de botones",
-        "Camiseta blanca térmica",
-        "Chinos gris claro rectos",
-        "Zapatillas crema",
-        "Bufanda azul"
+        "Sobrecamisa índigo gruesa",
+        "Sudadera lisa verde esmeralda",
+        "Camiseta blanca",
+        "Chinos arena rectos",
+        "Zapatillas retro blancas",
+        "Abrigo de lana para primera hora"
       ],
-      "brands": "AMI Paris · COS · New Balance",
-      "trend": "Rojo y marino presentes en AMI primavera 2027; combinación personal.",
-      "alternative": "Reutiliza el jersey rojo de cremallera y chaquetón de tu foto."
+      "brands": "A.P.C. · Arket · Adidas Originals",
+      "trend": "Sobrecamisas y capas documentadas por GQ en 2026; adaptación urbana.",
+      "alternative": "Cazadora vaquera propia y sudadera lisa; Mango o Uniqlo si falta una prenda."
     },
     {
-      "title": "Midnight Espresso",
+      "title": "Soho Plum",
       "occasion": "Cena/evento/concierto",
       "image": "",
-      "imageSource": "Esquire",
-      "sourceUrl": "https://www.esquire.com/style/mens-fashion/a74662731/winter-clothes-for-men/",
+      "imageSource": "Inspiración Vogue Runway y Esquire",
+      "sourceUrl": "https://www.vogue.com/fashion-shows/spring-2027-menswear/sanderlak",
       "pieces": [
-        "Abrigo largo azul noche",
-        "Americana gris de espiga",
-        "Jersey chocolate de cuello alto",
-        "Pantalón crema de lana recto",
-        "Botines Chelsea marrones"
+        "Abrigo camel de lana",
+        "Cazadora corta de piel marrón lisa",
+        "Camisa blanca abierta un botón",
+        "Pantalón ciruela oscuro de pinzas recto",
+        "Botines marrones"
       ],
-      "brands": "Suitsupply · Massimo Dutti · Reiss",
-      "trend": "Cuello alto y capas de punto recomendados por Esquire para invierno 2026.",
-      "alternative": "Americana propia y jersey de cuello alto; chinos claros con capa térmica si no tienes lana."
+      "brands": "Sandro · Reiss · Massimo Dutti",
+      "trend": "Sanderlak primavera 2027 muestra morados y piel; Esquire documenta cazadoras de ante con sastrería en 2026. Adaptación propia, no previsión confirmada de ventas.",
+      "alternative": "Pantalón azul marino propio y jersey fino ciruela en lugar de comprar pantalón."
     }
   ],
   "spotlight": {
-    "name": "Suitsupply",
-    "description": "Sastrería contemporánea y punto de lana merina para combinar con denim y chinos.",
-    "url": "https://suitsupply.com/en-es/men/knitwear?oosPID=SW2261"
+    "name": "A.P.C.",
+    "description": "Denim francés depurado, sobrecamisas y punto. Su catálogo incluye vaqueros rectos y sobrecamisas índigo.",
+    "url": "https://www.apcstore.com/collections/men"
   },
   "sources": [
     {
-      "name": "AEMET",
-      "url": "https://www.aemet.es/es/eltiempo/prediccion/espana?p=28&w="
+      "name": "Madrid tiempo",
+      "url": "https://eltiempoen.net/el-tiempo-en-madrid"
     },
     {
-      "name": "RTVE",
-      "url": "https://www.rtve.es/eltiempo/localidades/madrid/39482.shtml?origen=app"
+      "name": "La Vanguardia Madrid",
+      "url": "https://www.lavanguardia.com/eltiempo/madrid"
     },
     {
-      "name": "Vogue Runway AMI",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-menswear/ami"
+      "name": "GQ camisas denim",
+      "url": "https://www.gq.com/story/best-denim-shirts-for-men"
     },
     {
-      "name": "Vogue Runway Brooks Brothers",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/brooks-brothers"
+      "name": "GQ sobrecamisas",
+      "url": "https://www.gq.com/story/shirt-jackets-for-men"
     },
     {
-      "name": "Esquire",
-      "url": "https://www.esquire.com/style/mens-fashion/a74662731/winter-clothes-for-men/"
+      "name": "Vogue Runway Sanderlak",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-menswear/sanderlak"
     },
     {
-      "name": "Suitsupply",
-      "url": "https://suitsupply.com/en-es/men/knitwear?oosPID=SW2261"
+      "name": "Vogue street style París",
+      "url": "https://www.vogue.com/slideshow/the-best-street-style-photos-from-the-spring-2027-menswear-shows-in-paris"
+    },
+    {
+      "name": "Esquire Lennon Gallagher",
+      "url": "https://www.esquire.com/uk/style/a70047920/lennon-gallagher-interview/"
+    },
+    {
+      "name": "A.P.C.",
+      "url": "https://www.apcstore.com/collections/men"
     }
   ]
 }
