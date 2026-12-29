@@ -1,97 +1,96 @@
 {
-  "date": "2026-12-28",
-  "note": "Madrid: máxima 14–15 °C, mínimas dispares de 3–8 °C según fuentes, 0 % de lluvia. Abrigo por la mañana y capas desmontables. Imágenes directas no verificadas.",
+  "date": "2026-12-29",
+  "note": "Madrid 4–14 °C según previsión AEMET recogida por Somos Madrid; poco nuboso, sin lluvia prevista. Capas de lana desmontables. Imágenes directas no verificadas.",
   "looks": [
     {
-      "title": "Blue Note",
+      "title": "Rive Gauche",
       "occasion": "Trabajo creativo",
       "image": "",
-      "imageSource": "Inspiración editorial GQ",
-      "sourceUrl": "https://www.gq.com/story/best-denim-shirts-for-men",
+      "imageSource": "Inspiración Vogue Runway",
+      "sourceUrl": "https://www.vogue.com/fashion-shows/spring-2027-menswear/bed-jw-ford",
       "pieces": [
-        "Abrigo de lana azul marino",
-        "Camisa chambray azul claro",
-        "Jersey fino amarillo mostaza luminoso",
-        "Pantalón azul marino de pinzas recto",
-        "Mocasines de piel marrón"
+        "Abrigo azul marino de lana",
+        "Americana azul de raya diplomática fina",
+        "Camisa blanca",
+        "Vaqueros azul medio rectos",
+        "Botas coñac"
       ],
-      "brands": "A.P.C. · COS · Dr. Martens",
-      "trend": "GQ documenta la camisa denim con sastrería en 2026; combinación cromática propia.",
-      "alternative": "Camisa azul o blanca propia, jersey de color y pantalón de vestir; Uniqlo si falta punto."
+      "brands": "Paul Smith · COS · Levi’s",
+      "trend": "Bed j.w. Ford primavera 2027 muestra rayas y sastrería relajada; adaptación invernal propia.",
+      "alternative": "Americana azul lisa y camisa de rayas verticales propias."
     },
     {
-      "title": "Indigo Club",
+      "title": "Tribeca Sport",
       "occasion": "Casual urbano",
       "image": "",
-      "imageSource": "Inspiración editorial GQ",
-      "sourceUrl": "https://www.gq.com/story/shirt-jackets-for-men",
+      "imageSource": "Inspiración GQ y Vogue Street Style",
+      "sourceUrl": "https://www.gq.com/story/the-best-rugby-shirts-will-toughen-up-your-wardrobe",
       "pieces": [
-        "Sobrecamisa índigo gruesa",
-        "Sudadera lisa verde esmeralda",
-        "Camiseta blanca",
-        "Chinos arena rectos",
-        "Zapatillas retro blancas",
-        "Abrigo de lana para primera hora"
+        "Chaquetón gris claro de lana",
+        "Polo rugby azul royal liso con cuello blanco",
+        "Camiseta térmica blanca",
+        "Vaqueros crudos rectos",
+        "Zapatillas retro azul y crema"
       ],
-      "brands": "A.P.C. · Arket · Adidas Originals",
-      "trend": "Sobrecamisas y capas documentadas por GQ en 2026; adaptación urbana.",
-      "alternative": "Cazadora vaquera propia y sudadera lisa; Mango o Uniqlo si falta una prenda."
+      "brands": "Gant · Noah · Adidas Originals",
+      "trend": "GQ documenta polos rugby en septiembre 2026; paleta propia sin rayas horizontales.",
+      "alternative": "Jersey azul con camisa blanca y chinos crema propios."
     },
     {
-      "title": "Soho Plum",
+      "title": "Electric Soho",
       "occasion": "Cena/evento/concierto",
       "image": "",
-      "imageSource": "Inspiración Vogue Runway y Esquire",
-      "sourceUrl": "https://www.vogue.com/fashion-shows/spring-2027-menswear/sanderlak",
+      "imageSource": "Inspiración Esquire",
+      "sourceUrl": "https://www.esquire.com/uk/style/fashion/a74588936/overknits-for-men/",
       "pieces": [
-        "Abrigo camel de lana",
-        "Cazadora corta de piel marrón lisa",
-        "Camisa blanca abierta un botón",
-        "Pantalón ciruela oscuro de pinzas recto",
-        "Botines marrones"
+        "Abrigo azul noche",
+        "Chaqueta de punto grueso color tabaco con botones",
+        "Polo fino azul hielo",
+        "Pantalón gris antracita recto",
+        "Mocasines marrones"
       ],
-      "brands": "Sandro · Reiss · Massimo Dutti",
-      "trend": "Sanderlak primavera 2027 muestra morados y piel; Esquire documenta cazadoras de ante con sastrería en 2026. Adaptación propia, no previsión confirmada de ventas.",
-      "alternative": "Pantalón azul marino propio y jersey fino ciruela en lugar de comprar pantalón."
+      "brands": "Percival · NN.07 · Dr. Martens",
+      "trend": "Esquire documenta la chaqueta de punto grueso en diciembre 2026; contraste cromático propio.",
+      "alternative": "Cárdigan grueso propio y camisa azul clara; Mango o Uniqlo si falta punto."
     }
   ],
   "spotlight": {
-    "name": "A.P.C.",
-    "description": "Denim francés depurado, sobrecamisas y punto. Su catálogo incluye vaqueros rectos y sobrecamisas índigo.",
-    "url": "https://www.apcstore.com/collections/men"
+    "name": "Percival",
+    "description": "Firma británica con camisas de punto y polos de botones con texturas y detalles especiales.",
+    "url": "https://www.percivalclo.com/collections/knitted-shirts"
   },
   "sources": [
     {
-      "name": "Madrid tiempo",
-      "url": "https://eltiempoen.net/el-tiempo-en-madrid"
+      "name": "AEMET",
+      "url": "https://www.aemet.es/es/eltiempo/prediccion/espana?p=28&w=1"
     },
     {
-      "name": "La Vanguardia Madrid",
-      "url": "https://www.lavanguardia.com/eltiempo/madrid"
+      "name": "Somos Madrid",
+      "url": "https://www.eldiario.es/madrid/somos/tiempo-madrid-hoy-29-diciembre-clima-estable-ligero-descenso-temperaturas_1_13762445.html"
     },
     {
-      "name": "GQ camisas denim",
-      "url": "https://www.gq.com/story/best-denim-shirts-for-men"
+      "name": "Vogue Runway",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-menswear/bed-jw-ford"
     },
     {
-      "name": "GQ sobrecamisas",
-      "url": "https://www.gq.com/story/shirt-jackets-for-men"
+      "name": "GQ",
+      "url": "https://www.gq.com/story/the-best-rugby-shirts-will-toughen-up-your-wardrobe"
     },
     {
-      "name": "Vogue Runway Sanderlak",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-menswear/sanderlak"
+      "name": "Esquire",
+      "url": "https://www.esquire.com/uk/style/fashion/a74588936/overknits-for-men/"
     },
     {
-      "name": "Vogue street style París",
-      "url": "https://www.vogue.com/slideshow/the-best-street-style-photos-from-the-spring-2027-menswear-shows-in-paris"
+      "name": "Vogue Street Style",
+      "url": "https://www.vogue.com/article/the-9-hottest-street-style-trends-from-the-spring-2027-menswear-season"
     },
     {
-      "name": "Esquire Lennon Gallagher",
-      "url": "https://www.esquire.com/uk/style/a70047920/lennon-gallagher-interview/"
+      "name": "Vogue previsiones",
+      "url": "https://www.vogue.com/article/6-menswear-trend-predictions-for-spring-summer-2027"
     },
     {
-      "name": "A.P.C.",
-      "url": "https://www.apcstore.com/collections/men"
+      "name": "Percival",
+      "url": "https://www.percivalclo.com/collections/knitted-shirts"
     }
   ]
 }
