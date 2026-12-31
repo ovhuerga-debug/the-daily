@@ -1,96 +1,93 @@
 {
-  "date": "2026-12-29",
-  "note": "Madrid 4–14 °C según previsión AEMET recogida por Somos Madrid; poco nuboso, sin lluvia prevista. Capas de lana desmontables. Imágenes directas no verificadas.",
+  "date": "2026-12-31",
+  "note": "Nochevieja: Madrid 4–10 °C según AEMET, frío al final del día. Imágenes directas no verificadas.",
   "looks": [
     {
-      "title": "Rive Gauche",
+      "title": "Studio 27",
       "occasion": "Trabajo creativo",
       "image": "",
-      "imageSource": "Inspiración Vogue Runway",
-      "sourceUrl": "https://www.vogue.com/fashion-shows/spring-2027-menswear/bed-jw-ford",
+      "imageSource": "Inspiración editorial GQ",
+      "sourceUrl": "https://www.gq.com/story/the-best-corduroy-pants",
       "pieces": [
-        "Abrigo azul marino de lana",
-        "Americana azul de raya diplomática fina",
-        "Camisa blanca",
-        "Vaqueros azul medio rectos",
-        "Botas coñac"
+        "Abrigo camel de lana",
+        "Jersey azul marino de pico",
+        "Camisa blanca de rayas verticales azules",
+        "Pantalón de pana azul marino recto",
+        "Botines coñac"
       ],
-      "brands": "Paul Smith · COS · Levi’s",
-      "trend": "Bed j.w. Ford primavera 2027 muestra rayas y sastrería relajada; adaptación invernal propia.",
-      "alternative": "Americana azul lisa y camisa de rayas verticales propias."
+      "brands": "NN.07 · COS · Uniqlo",
+      "trend": "GQ documenta la pana recta en 2026; silueta relajada y capas.",
+      "alternative": "Camisa propia y chinos marinos en lugar de pana."
     },
     {
-      "title": "Tribeca Sport",
+      "title": "Orange Avenue",
       "occasion": "Casual urbano",
       "image": "",
-      "imageSource": "Inspiración GQ y Vogue Street Style",
-      "sourceUrl": "https://www.gq.com/story/the-best-rugby-shirts-will-toughen-up-your-wardrobe",
+      "imageSource": "Inspiración Vogue Runway",
+      "sourceUrl": "https://www.vogue.com/article/are-the-spring-2027-menswear-shows-closing-the-swag-gap",
       "pieces": [
-        "Chaquetón gris claro de lana",
-        "Polo rugby azul royal liso con cuello blanco",
-        "Camiseta térmica blanca",
-        "Vaqueros crudos rectos",
-        "Zapatillas retro azul y crema"
+        "Chaquetón crema de lana",
+        "Jersey azul petróleo",
+        "Vaqueros azul claro rectos",
+        "Bufanda naranja mandarina",
+        "Zapatillas claras y calcetines gruesos"
       ],
-      "brands": "Gant · Noah · Adidas Originals",
-      "trend": "GQ documenta polos rugby en septiembre 2026; paleta propia sin rayas horizontales.",
-      "alternative": "Jersey azul con camisa blanca y chinos crema propios."
+      "brands": "Arket · Levi’s · Hoka",
+      "trend": "Mandarina y azul piscina vistos en Auralee primavera 2027; adaptación cromática propia.",
+      "alternative": "Abrigo propio y vaqueros Levi’s; basta una bufanda de color."
     },
     {
-      "title": "Electric Soho",
+      "title": "Midnight Premiere",
       "occasion": "Cena/evento/concierto",
       "image": "",
       "imageSource": "Inspiración Esquire",
-      "sourceUrl": "https://www.esquire.com/uk/style/fashion/a74588936/overknits-for-men/",
+      "sourceUrl": "https://www.esquire.com/style/mens-fashion/g69999404/best-blazer-for-men/",
       "pieces": [
-        "Abrigo azul noche",
-        "Chaqueta de punto grueso color tabaco con botones",
-        "Polo fino azul hielo",
-        "Pantalón gris antracita recto",
-        "Mocasines marrones"
+        "Abrigo largo azul noche",
+        "Americana de terciopelo verde botella",
+        "Camisa blanca",
+        "Pantalón gris perla de lana recto",
+        "Mocasines negros Dr. Martens",
+        "Bufanda de lana marino"
       ],
-      "brands": "Percival · NN.07 · Dr. Martens",
-      "trend": "Esquire documenta la chaqueta de punto grueso en diciembre 2026; contraste cromático propio.",
-      "alternative": "Cárdigan grueso propio y camisa azul clara; Mango o Uniqlo si falta punto."
+      "brands": "Reiss · Massimo Dutti · Dr. Martens",
+      "trend": "Esquire recomienda terciopelo para fiestas; contraste verde y gris de propuesta propia.",
+      "alternative": "Americana azul de tu traje y camisa blanca; sin compra necesaria."
     }
   ],
   "spotlight": {
-    "name": "Percival",
-    "description": "Firma británica con camisas de punto y polos de botones con texturas y detalles especiales.",
-    "url": "https://www.percivalclo.com/collections/knitted-shirts"
+    "name": "NN.07",
+    "description": "Firma danesa de básicos contemporáneos. Aden de pana recta azul marino como referencia de silueta.",
+    "url": "https://www.nn07.com/en/eu/aden-50004-deep-navy"
   },
   "sources": [
     {
       "name": "AEMET",
-      "url": "https://www.aemet.es/es/eltiempo/prediccion/espana?p=28&w=1"
-    },
-    {
-      "name": "Somos Madrid",
-      "url": "https://www.eldiario.es/madrid/somos/tiempo-madrid-hoy-29-diciembre-clima-estable-ligero-descenso-temperaturas_1_13762445.html"
-    },
-    {
-      "name": "Vogue Runway",
-      "url": "https://www.vogue.com/fashion-shows/spring-2027-menswear/bed-jw-ford"
+      "url": "https://www.aemet.es/es/eltiempo/prediccion/espana?k=mad&w=11"
     },
     {
       "name": "GQ",
-      "url": "https://www.gq.com/story/the-best-rugby-shirts-will-toughen-up-your-wardrobe"
+      "url": "https://www.gq.com/story/the-best-corduroy-pants"
+    },
+    {
+      "name": "Vogue Runway",
+      "url": "https://www.vogue.com/article/are-the-spring-2027-menswear-shows-closing-the-swag-gap"
     },
     {
       "name": "Esquire",
-      "url": "https://www.esquire.com/uk/style/fashion/a74588936/overknits-for-men/"
+      "url": "https://www.esquire.com/style/mens-fashion/g69999404/best-blazer-for-men/"
     },
     {
       "name": "Vogue Street Style",
-      "url": "https://www.vogue.com/article/the-9-hottest-street-style-trends-from-the-spring-2027-menswear-season"
+      "url": "https://www.vogue.com/article/outfit-ideas-best-street-style-2026"
     },
     {
-      "name": "Vogue previsiones",
+      "name": "Vogue previsiones 2027",
       "url": "https://www.vogue.com/article/6-menswear-trend-predictions-for-spring-summer-2027"
     },
     {
-      "name": "Percival",
-      "url": "https://www.percivalclo.com/collections/knitted-shirts"
+      "name": "NN.07",
+      "url": "https://www.nn07.com/en/eu/aden-50004-deep-navy"
     }
   ]
 }
