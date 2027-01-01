@@ -1,93 +1,88 @@
 {
-  "date": "2026-12-31",
-  "note": "Nochevieja: Madrid 4–10 °C según AEMET, frío al final del día. Imágenes directas no verificadas.",
+  "date": "2027-01-01",
+  "note": "Año Nuevo: AEMET Madrid 4–10 °C; capas cálidas. Previsión seca en capital. Imágenes directas no verificadas.",
   "looks": [
     {
-      "title": "Studio 27",
+      "title": "Paris Rose",
       "occasion": "Trabajo creativo",
       "image": "",
-      "imageSource": "Inspiración editorial GQ",
-      "sourceUrl": "https://www.gq.com/story/the-best-corduroy-pants",
+      "imageSource": "Inspiración AMI, no fotografía exacta",
+      "sourceUrl": "https://www.vogue.com/fashion-shows/spring-2027-menswear/ami",
       "pieces": [
-        "Abrigo camel de lana",
-        "Jersey azul marino de pico",
-        "Camisa blanca de rayas verticales azules",
-        "Pantalón de pana azul marino recto",
-        "Botines coñac"
+        "Chaquetón azul marino",
+        "Cárdigan gris perla de lana",
+        "Camisa rosa de rayas verticales",
+        "Vaqueros índigo rectos",
+        "Botines marrones"
       ],
-      "brands": "NN.07 · COS · Uniqlo",
-      "trend": "GQ documenta la pana recta en 2026; silueta relajada y capas.",
-      "alternative": "Camisa propia y chinos marinos en lugar de pana."
+      "brands": "AMI · Gant · Levi’s",
+      "trend": "Preppy contemporáneo visto en AMI primavera 2027; denim oscuro como previsión de Vogue.",
+      "alternative": "Camisa blanca propia y cárdigan gris de Uniqlo."
     },
     {
-      "title": "Orange Avenue",
+      "title": "Brooklyn Club",
       "occasion": "Casual urbano",
       "image": "",
-      "imageSource": "Inspiración Vogue Runway",
-      "sourceUrl": "https://www.vogue.com/article/are-the-spring-2027-menswear-shows-closing-the-swag-gap",
+      "imageSource": "Inspiración GQ",
+      "sourceUrl": "https://www.gq.com/story/the-best-rugby-shirts-will-toughen-up-your-wardrobe",
       "pieces": [
-        "Chaquetón crema de lana",
-        "Jersey azul petróleo",
-        "Vaqueros azul claro rectos",
-        "Bufanda naranja mandarina",
-        "Zapatillas claras y calcetines gruesos"
+        "Abrigo gris de lana",
+        "Polo rugby verde esmeralda liso con cuello blanco",
+        "Camiseta térmica",
+        "Chinos beige rectos",
+        "Hoka claras"
       ],
-      "brands": "Arket · Levi’s · Hoka",
-      "trend": "Mandarina y azul piscina vistos en Auralee primavera 2027; adaptación cromática propia.",
-      "alternative": "Abrigo propio y vaqueros Levi’s; basta una bufanda de color."
+      "brands": "Ralph Lauren · Arket · Hoka",
+      "trend": "Rugby preppy documentado por GQ en 2026.",
+      "alternative": "Jersey verde y camisa blanca del armario."
     },
     {
-      "title": "Midnight Premiere",
+      "title": "Blue Hour",
       "occasion": "Cena/evento/concierto",
       "image": "",
-      "imageSource": "Inspiración Esquire",
-      "sourceUrl": "https://www.esquire.com/style/mens-fashion/g69999404/best-blazer-for-men/",
+      "imageSource": "Inspiración street style Vogue",
+      "sourceUrl": "https://www.vogue.com/slideshow/the-best-street-style-photos-from-the-spring-2027-menswear-shows-in-milan",
       "pieces": [
         "Abrigo largo azul noche",
-        "Americana de terciopelo verde botella",
-        "Camisa blanca",
-        "Pantalón gris perla de lana recto",
-        "Mocasines negros Dr. Martens",
-        "Bufanda de lana marino"
+        "Polo de punto azul medio con cuello marino",
+        "Pantalón chocolate de lana recto",
+        "Botines negros Chelsea",
+        "Bufanda crema"
       ],
-      "brands": "Reiss · Massimo Dutti · Dr. Martens",
-      "trend": "Esquire recomienda terciopelo para fiestas; contraste verde y gris de propuesta propia.",
-      "alternative": "Americana azul de tu traje y camisa blanca; sin compra necesaria."
+      "brands": "Percival · COS · Massimo Dutti",
+      "trend": "Sastrería vista en street style de Milán; combinación cromática editorial.",
+      "alternative": "Jersey azul y pantalón marrón propios."
     }
   ],
   "spotlight": {
-    "name": "NN.07",
-    "description": "Firma danesa de básicos contemporáneos. Aden de pana recta azul marino como referencia de silueta.",
-    "url": "https://www.nn07.com/en/eu/aden-50004-deep-navy"
+    "name": "Percival",
+    "description": "Moda masculina londinense con punto de personalidad; Picnic Polo bicolor como referencia.",
+    "url": "https://www.percivalclo.com/products/two-toned-picnic-polo-shirt-cotton-navy"
   },
   "sources": [
     {
       "name": "AEMET",
-      "url": "https://www.aemet.es/es/eltiempo/prediccion/espana?k=mad&w=11"
+      "url": "https://www.aemet.es/es/eltiempo/prediccion/espana?p=28&w="
+    },
+    {
+      "name": "Vogue Runway AMI",
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-menswear/ami"
     },
     {
       "name": "GQ",
-      "url": "https://www.gq.com/story/the-best-corduroy-pants"
-    },
-    {
-      "name": "Vogue Runway",
-      "url": "https://www.vogue.com/article/are-the-spring-2027-menswear-shows-closing-the-swag-gap"
-    },
-    {
-      "name": "Esquire",
-      "url": "https://www.esquire.com/style/mens-fashion/g69999404/best-blazer-for-men/"
+      "url": "https://www.gq.com/story/the-best-rugby-shirts-will-toughen-up-your-wardrobe"
     },
     {
       "name": "Vogue Street Style",
-      "url": "https://www.vogue.com/article/outfit-ideas-best-street-style-2026"
+      "url": "https://www.vogue.com/slideshow/the-best-street-style-photos-from-the-spring-2027-menswear-shows-in-milan"
     },
     {
-      "name": "Vogue previsiones 2027",
+      "name": "Vogue previsiones",
       "url": "https://www.vogue.com/article/6-menswear-trend-predictions-for-spring-summer-2027"
     },
     {
-      "name": "NN.07",
-      "url": "https://www.nn07.com/en/eu/aden-50004-deep-navy"
+      "name": "Percival",
+      "url": "https://www.percivalclo.com/products/two-toned-picnic-polo-shirt-cotton-navy"
     }
   ]
 }
